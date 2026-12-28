@@ -200,7 +200,8 @@ Before submitting a pull request:
 
 1. A maintainer or reviewer will review the PR.
 2. Address any requested updates in the same branch.
-3. Once approved, the change can be merged into `main`.
+3. After required checks and review, squash and merge into `main` using a Conventional Commit PR title.
+4. Start new work from updated `main`; follow repository-configured cleanup of merged remote heads. Never reuse a merged working branch.
 
 ### PR Template
 
